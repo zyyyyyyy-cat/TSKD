@@ -1,0 +1,15 @@
+experiment: T0
+seed: 0
+data:
+  root: /data
+  dataset_dir: WHU-MARS
+loss:
+  use_si: false
+  use_triplet: true
+  use_sm: false
+  use_md: false
+  triplet_scope: joint_code
+  sm_distance: l1
+  lambda_sm: 0.0
+  lambda_md: 0.0
+  md_start_epoch: 16
